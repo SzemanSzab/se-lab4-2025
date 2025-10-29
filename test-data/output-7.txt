@@ -1,2 +1,4 @@
 SUCCESS  # GT4500 létrehozása
 FAIL  # Tüzelés ALL módban
+
+# Change something to create PR
