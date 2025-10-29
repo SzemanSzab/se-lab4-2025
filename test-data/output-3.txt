@@ -1,0 +1,5 @@
+SUCCESS  # GT4500 létrehozása
+
+SUCCESS  # Lövés az 1. rekeszből
+SUCCESS  # Lövés a 2. rekeszből
+FAIL  # Lövés az 1. rekeszből

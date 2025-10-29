@@ -1,0 +1,15 @@
+# Űrhajó létrehozása: 
+#   1. rekesz: 2 db torpedó és 0.0 hibaráta
+#   2. rekesz: 0 db torpedó és 0.0 hibaráta
+
+GT4500,2,0,0,0
+
+# Tüzelés az 1. rekeszből
+TORPEDO,SINGLE
+
+# Tüzelés a 2. rekeszből
+TORPEDO,SINGLE
+
+# Tüzelés a 2. rekeszből
+TORPEDO,SINGLE
+
